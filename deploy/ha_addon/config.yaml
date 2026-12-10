@@ -1,0 +1,32 @@
+# TriLola als Home-Assistant-App (früher „Add-on“).
+# Installation: deploy/bluecat_deploy.py ha-addon (bzw. Oberfläche → Wartung → Home Assistant)
+name: TriLola
+description: Katzen-Tracker / cat tracker – Rollout, Karte/map, Kalibrierung/calibration, Hotspots
+version: "2.8.0"
+slug: trilola
+arch:
+  - aarch64
+  - amd64
+init: false
+startup: application
+boot: auto
+# Zeit zum sauberen Beenden (Tracker speichert Mesh-Baselines)
+timeout: 30
+ingress: true
+ingress_port: 8765
+panel_icon: mdi:cat
+panel_title: TriLola
+# Host-Netz: ESP32-Updates per WLAN (der ESP verbindet sich zurück) und die Shelly-Suche brauchen es
+host_network: true
+# ESP32 per USB flashen, wenn er an diesem Rechner steckt
+uart: true
+# Hotspots: Kippy-GPS-Verlauf über den Dienst kippy.export_history (HA-API) und dessen Datei in www/ lesen
+homeassistant_api: true
+map:
+  - addon_config:rw
+  - homeassistant_config:ro
+# Werkzeuge und Kachel-Cache nicht mit sichern (groß, jederzeit neu ladbar)
+backup_exclude:
+  - "*platformio/*"
+  - "*pio_workspace/*"
+  - "*tile_cache/*"

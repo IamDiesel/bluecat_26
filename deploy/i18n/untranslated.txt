@@ -1,0 +1,34 @@
+## Texte, die das Prüfskript (i18n_extract.py) findet, die aber bewusst nicht übersetzt werden:
+## Code-Kommentare in erzeugten Dateien, Teilstücke, die an anderer Stelle vollständig im Katalog stehen,
+## Kennungen, Home-Assistant-Entitätsnamen (bleiben wie angelegt). Ein Text je Zeile, \n als \\n.
+ läuft ✔
+OK [tracker] node = "{target}"
+TriLola-Rollout/2.1 (privater BLE-Innenraum-Tracker; lokale Einrichtungsoberflaeche)
+    echo '» Baue neu (Bauen dauert einige Minuten) ...'
+ + Tracker
+ – Port belegt oder ESP32 nicht im Flash-Modus (BOOT-Taste beim Verbinden gedrückt halten)
+# Bearbeiten mit der Rollout-Oberfläche (rollout.bat) oder von Hand;
+# Bluecat/TriLola – Rollout-Konfiguration (enthält Passwörter, wird nicht committet).
+# Erzeugt von deploy/bluecat_deploy.py aus fleet.toml – nicht von Hand ändern.
+# prüfen: python deploy/bluecat_deploy.py check
+, Einstellungen: {join_c_2_for_c_in_settin}
+// Erzeugt von deploy/bluecat_deploy.py aus fleet.toml – nicht von Hand ändern.
+=== Status ===
+Bluecat BLE-Sensor
+ESP32-OTA unvollständig: 
+Pi-Rollout unvollständig: 
+Shelly-Rollout unvollständig: 
+Tracker gleichzeitig im Add-on und auf 
+fleet.toml{Cache_if_os_path_exists_} und {copied} Grundriss-Dateien übernommen
+if printf '%s' "$info" | grep -q "\\"version\\": *\\"$V\\""; then echo "» Installiert: $V"; else echo "» Achtung: installiert ist nicht $V – Einstellungen → Apps → TriLola prüfen"; fi
+nicht gefunden: 
+printf '%s' "$info" | grep -q "\\"version_latest\\": *\\"$V\\"" || echo '» Hinweis: Der App-Store zeigt die neue Version noch nicht – baue trotzdem neu.'
+{len_sensors} Geräte, Grundriss {len_fp_get_walls_or} Wände / {len_fp_get_rooms_or} Räume, Kartenbezug {ja_if_geo_get_lat_is_not}, {len_overrides} geänderte Feintuning-Werte
+kippy.export_history: HTTP {error_code}
+{field} ist nicht plausibel.
+{key}: ungültige Zahl
+{key}: {number} liegt nicht zwischen {low} und {high}
+BLE-Sensor ({data_get_implementation_})
+TriLola Mesh-Baseline neu lernen
+TriLola Tracker
+{name} Höhe über Boden
